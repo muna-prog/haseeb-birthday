@@ -48,6 +48,12 @@ else:
         st.image(img, width=300)
     except:
         st.write("📸 Photo yahan aayegi")
+        
+        try:
+    img2 = Image.open("haseeb2.jpg")
+    st.image(img2, caption="Our Fav Moment ❤️🎂", width=300)
+except:
+    st.write("")
 
     st.markdown("---")
     st.markdown("## 🎂")
