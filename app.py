@@ -53,25 +53,40 @@ else:
     st.markdown("## 🎂")
     st.markdown("""
     **Haseeb Saeen,**
-    🎂✨ *Happy Birthday* to my best partner, weirdo equal, other half, crazy love and the most beautiful idiot on earth! 🫣💖
-    To explain in words how much you mean to me would be an impossibility. 🥺💭
-    I would give up eating chocolates before doing that 🍫🙈
-    The time I've spent holding your hands were the best time of my entire life 🤝💗
-    Happy Birthday 🎉🎂
-    Just imagine me doing that now...
-    Hug ur phn, close to your chest and hear me screaming into your ear 📱🫂
-    Happy Birthday hasii🥳💕
-    You've taught me to see beauty where there wasn't any... ✨👀
-    You've taught me that it isn't weird to be the craziest one 🤪
-    All the memories we made together are not just memories. They are poems etched in my heart... 📝❤️
-    Poems only we both can understand. 🫀🔐
-    ✨ *Happy Birthday to my forever love!* 💖
-You're the person I turn to for laughter, comfort, and advice, and I don't know what I'd do without you. 😂🤗💭
-Every memory we've shared and every crazy adventure we've had together means the world to me. 🌍💫🤪
-You are one of the most amazing people I know, and I feel blessed to call you my better half. 🥹🫶✨
-May this birthday be as incredible as you are, filled with everything your heart desires. 🎉🎁💗
-Cheers to many more years of love and fun! 🥂🎈💃
+    🎂✨ *Happy Birthday*
+     *Happy Birthday, My Love! 🎂❤️*
 
+Every day with you is a blessing, and I'm sooo thankful to Allah for bringing you into my life. 🥹🤲
+
+Calling you my partner fills my heart with pure joy. 💖
+To be honest, I never imagined I'd meet someone as incredible as you. But here you are, becoming everything I ever wanted and more — a true peace of mind. 🫶✨
+
+I don't even know where to begin because putting my feelings for you into words feels almost impossible. 🥺💭
+You came into my life so quietly, but somehow you changed everything so deeply. ✨
+With you, love doesn't feel complicated — it feels safe, warm, and real. 🏡❤️
+
+You are the one I look for in every room, the one who makes ordinary days feel special just by being there. 👀💖
+Your voice calms me, your smile fixes my worst moods, and your presence alone makes me feel protected in a way I can't explain. 🫂🥹
+
+Words fail to capture just how special you are to me. You've become a part of me in a way I didn't think was possible, and I hope this connection only grows as time goes on. ⏳❤️
+
+I like you sooo much, more than I've ever liked anyone before. Falling for you has been the BEST thing that ever happened to me, and I hope we continue to experience beautiful memories. 💍🤍🕊️
+
+The day we first connected will always be OUR day — the day everything changed for the better. Meeting you has been the greatest blessing of my life. 💫
+
+On your special day, I just want you to know how much you mean to me. Thank you for all the laughter, care, and beautiful memories we've shared.💐 😍
+You make even the ordinary days feel sooo special.
+
+I pray this year brings you happiness, success, good health, and everything you've been silently working for. 🤲✨
+May your smile never fade and your dreams continue to come true. 😁💫
+
+*You're not just my boyfriend. You're my comfort, my peace, and my favourite person in the world. 🌍❤️*
+
+*Happiest Birthday, My Sweetheart! 🥳💕*
+*Stay with me forever, ok? Promise? 🤞*
+From;
+*- Your Muna * 🥂🎈💃
+     To;
 ♡ Gözümün Nuru ♡ 🌸
     **Please stay with me forever, never leave me alone.**
     """)
