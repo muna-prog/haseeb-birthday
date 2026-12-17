@@ -26,7 +26,7 @@ if not st.session_state.opened:
     st.markdown("# 🎂")
     st.markdown("### 🕯️🕯️🕯️")
     st.markdown("<br>", unsafe_allow_html=True)
-    st.markdown("**Tumhare liye ek chota sa gift hai...**")
+    st.markdown("**Mithuu ❣️ surprise for you...**")
     st.markdown("<br>", unsafe_allow_html=True)
 
     if st.button("👇 Tap To Open 👇"):
@@ -65,6 +65,14 @@ else:
     You've taught me that it isn't weird to be the craziest one 🤪
     All the memories we made together are not just memories. They are poems etched in my heart... 📝❤️
     Poems only we both can understand. 🫀🔐
+    ✨ *Happy Birthday to my forever love!* 💖
+You're the person I turn to for laughter, comfort, and advice, and I don't know what I'd do without you. 😂🤗💭
+Every memory we've shared and every crazy adventure we've had together means the world to me. 🌍💫🤪
+You are one of the most amazing people I know, and I feel blessed to call you my better half. 🥹🫶✨
+May this birthday be as incredible as you are, filled with everything your heart desires. 🎉🎁💗
+Cheers to many more years of love and fun! 🥂🎈💃
+
+♡ Gözümün Nuru ♡ 🌸
     **Please stay with me forever, never leave me alone.**
     """)
 
