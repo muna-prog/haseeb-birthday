@@ -48,11 +48,11 @@ else:
         st.image(img, width=300)
     except:
         st.write("📸 Photo yahan aayegi")
-        try:
-    img2 = Image.open("haseeb2.jpg")
-    st.image(img2, caption="Our Fav Moment ❤️🎂", width=300)
-except:
-    st.write("")
+    try:
+        img2 = Image.open("haseeb2.jpg")
+        st.image(img2, caption="Our Fav Moment ❤️🎂", width=300)
+    except:
+        st.write("📸 photo yahan ay gii")
 
     st.markdown("---")
     st.markdown("## 🎂")
@@ -85,7 +85,7 @@ You make even the ordinary days feel sooo special.
 I pray this year brings you happiness, success, good health, and everything you've been silently working for. 🤲✨
 May your smile never fade and your dreams continue to come true. 😁💫
 
-*You're not just my boyfriend. You're my comfort, my peace, and my favourite person in the world. 🌍❤️*
+*You're not just my czn. You're my comfort, my peace, and my favourite person in the world. 🌍❤️*
 
 *Happiest Birthday, My Sweetheart! 🥳💕*
 *Stay with me forever, ok? Promise? 🤞*
